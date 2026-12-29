@@ -249,7 +249,7 @@ CREATE TABLE `students` (
   `gender_id` bigint(20) UNSIGNED DEFAULT NULL,
   `academic_program_id` bigint(20) UNSIGNED NOT NULL COMMENT 'Filière de l étudiant',
   `academic_year_id` bigint(20) UNSIGNED NOT NULL COMMENT 'Année académique en cours',
-  `current_level` tinyint(3) UNSIGNED NOT NULL COMMENT 'Niveau actuel : 1=L1/10ème, 2=L2/11ème...',
+  `current_level` int(11) NOT NULL COMMENT 'Niveau actuel : 1=L1/10ème, 2=L2/11ème...',
   `created_at` timestamp NOT NULL DEFAULT current_timestamp(),
   `updated_at` timestamp NOT NULL DEFAULT current_timestamp() ON UPDATE current_timestamp()
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

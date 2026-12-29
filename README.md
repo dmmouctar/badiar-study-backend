@@ -68,15 +68,7 @@ L'API démarre sur `http://localhost:8080`.
 
 ## Compte par défaut
 
-Au premier démarrage, un compte **SUPER_ADMIN** est automatiquement créé :
-
-| Champ | Valeur |
-|---|---|
-| Email | `superadmin@badiar.com` |
-| Mot de passe | `BadiarAdmin@2025!` |
-
-> Changer ces valeurs en production via les variables d'environnement.
-
+Au premier démarrage, un compte **SUPER_ADMIN** est automatiquement créé 
 ---
 
 ## Authentification
