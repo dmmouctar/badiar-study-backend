@@ -29,10 +29,10 @@ public final class ValidationConstants {
     public static final int PASSWORD_MIN_LENGTH = 8;
     public static final int    PASSWORD_MAX_LENGTH = 255;
     public static final String PASSWORD_PATTERN =
-            "^(?=.*[a-z])(?=.*[A-Z])(?=.*\\d)(?=.*[@$!%*?&&#])[A-Za-z\\d@$!%*?&&#]{8,}$";
+            "^(?=.*[a-z])(?=.*[A-Z])(?=.*\\d)(?=.*[@$!%*?&#])[A-Za-z\\d@$!%*?&#]{8,}$";
     public static final String PASSWORD_PATTERN_MESSAGE =
             "Le mot de passe doit contenir au moins 8 caractères, une majuscule, " +
-                    "une minuscule, un chiffre et un caractère spécial (@$!%*?&&#)";
+                    "une minuscule, un chiffre et un caractère spécial (@$!%*?&#)";
 
     // ── Matricule ────────────────────────────────────────────────
     public static final int    REGISTRATION_NUMBER_MIN_LENGTH = 4;
